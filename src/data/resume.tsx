@@ -1,76 +1,66 @@
 import { Icons } from "@/components/icons";
-import { HomeIcon, NotebookIcon } from "lucide-react";
-import { ReactLight } from "@/components/ui/svgs/reactLight";
-import { NextjsIconDark } from "@/components/ui/svgs/nextjsIconDark";
-import { Typescript } from "@/components/ui/svgs/typescript";
-import { Nodejs } from "@/components/ui/svgs/nodejs";
-import { Python } from "@/components/ui/svgs/python";
-import { Golang } from "@/components/ui/svgs/golang";
-import { Postgresql } from "@/components/ui/svgs/postgresql";
-import { Docker } from "@/components/ui/svgs/docker";
-import { Kubernetes } from "@/components/ui/svgs/kubernetes";
-import { Java } from "@/components/ui/svgs/java";
-import { Csharp } from "@/components/ui/svgs/csharp";
+import {
+HomeIcon,
+NotebookIcon,
+Headphones,
+Wrench,
+Monitor,
+Network,
+FolderTree,
+ShieldCheck,
+Lock,
+KeyRound,
+AlertTriangle,
+ClipboardCheck,
+} from "lucide-react";
 
 export const DATA = {
-  name: "Dillion Verma",
-  initials: "DV",
-  url: "https://dillion.io",
-  location: "San Francisco, CA",
-  locationLink: "https://www.google.com/maps/place/sanfrancisco",
+  name: "Valerie Edo-Osagie",
+  initials: "VE",
+  url: "https://github.com/valerie-eo",
+  location: "Abuja, Nigeria",
+  locationLink: "https://www.google.com/maps/search/?api=1&query=Abuja%2C%20Nigeria",
   description:
-    "Software Engineer turned Entrepreneur. I love building things and helping people. Very active on Twitter.",
+    "IT Support Professional focused on technical troubleshooting, systems administration, and helping businesses maintain reliable technology environments.",
   summary:
-    "At the end of 2022, I quit my job as a software engineer to go fulltime into building and scaling my own SaaS businesses. In the past, [I pursued a double degree in computer science and business](/#education), [interned at big tech companies in Silicon Valley](https://www.youtube.com/watch?v=d-LJ2e5qKdE), and [competed in over 21 hackathons for fun](/#hackathons). I also had the pleasure of being a part of the first ever in-person cohort of buildspace called [buildspace sf1](https://buildspace.so/sf1).",
+    "I am an IT Support Professional with experience in helpdesk support and a growing foundation in systems administration, networking, and technical troubleshooting. I enjoy identifying technical problems, understanding how systems work, and helping people use technology more effectively. My goal is to help businesses build and maintain reliable, efficient technology environments.",
   avatarUrl: "/me.png",
   skills: [
-    { name: "React", icon: ReactLight },
-    { name: "Next.js", icon: NextjsIconDark },
-    { name: "Typescript", icon: Typescript },
-    { name: "Node.js", icon: Nodejs },
-    { name: "Python", icon: Python },
-    { name: "Go", icon: Golang },
-    { name: "Postgres", icon: Postgresql },
-    { name: "Docker", icon: Docker },
-    { name: "Kubernetes", icon: Kubernetes },
-    { name: "Java", icon: Java },
-    { name: "C++", icon: Csharp },
-  ],
+   { name: "IT Support", icon: Headphones },
+{ name: "Technical Troubleshooting", icon: Wrench },
+{ name: "Windows Administration", icon: Monitor },
+{ name: "Networking Fundamentals", icon: Network },
+{ name: "Active Directory", icon: FolderTree },
+{ name: "Cybersecurity Fundamentals", icon: ShieldCheck },
+{ name: "Information Security", icon: Lock },
+{ name: "Security Awareness", icon: ClipboardCheck },
+{ name: "Access Management", icon: KeyRound },
+{ name: "Incident Management", icon: AlertTriangle },
+{ name: "Risk Management", icon: ShieldCheck },
+],
   navbar: [
     { href: "/", icon: HomeIcon, label: "Home" },
     { href: "/blog", icon: NotebookIcon, label: "Blog" },
   ],
   contact: {
-    email: "hello@example.com",
+    email: "edoosagievalerie@gmail.com",
     tel: "+123456789",
     social: {
       GitHub: {
         name: "GitHub",
-        url: "https://dub.sh/dillion-github",
+        url: "https://github.com/valerie-eo",
         icon: Icons.github,
         navbar: true,
       },
 
       LinkedIn: {
         name: "LinkedIn",
-        url: "https://dub.sh/dillion-linkedin",
+        url: "www.linkedin.com/in/valerie-edo-osagie-718933287",
         icon: Icons.linkedin,
 
         navbar: true,
       },
-      X: {
-        name: "X",
-        url: "https://dub.sh/dillion-twitter",
-        icon: Icons.x,
-
-        navbar: true,
-      },
-      Youtube: {
-        name: "Youtube",
-        url: "https://dub.sh/dillion-youtube",
-        icon: Icons.youtube,
-        navbar: true,
-      },
+  
       email: {
         name: "Send Email",
         url: "#",
@@ -81,80 +71,34 @@ export const DATA = {
     },
   },
 
-  work: [
-    {
-      company: "Atomic Finance",
-      href: "https://atomic.finance",
-      badges: [],
-      location: "Remote",
-      title: "Bitcoin Protocol Engineer",
-      logoUrl: "/atomic.png",
-      start: "May 2021",
-      end: "Oct 2022",
-      description:
-        "Implemented the Bitcoin discreet log contract (DLC) protocol specifications as an open source Typescript SDK. Dockerized all microservices and setup production kubernetes cluster. Architected a data lake using AWS S3 and Athena for historical backtesting of bitcoin trading strategies. Built a mobile app using react native and typescript.",
-    },
-    {
-      company: "Shopify",
-      badges: [],
-      href: "https://shopify.com",
-      location: "Remote",
-      title: "Software Engineer",
-      logoUrl: "/shopify.svg",
-      start: "January 2021",
-      end: "April 2021",
-      description:
-        "Implemented a custom Kubernetes controller in Go to automate the deployment of MySQL and ProxySQL custom resources in order to enable 2,000+ internal developers to instantly deploy their app databases to production. Wrote several scripts in Go to automate MySQL database failovers while maintaining master-slave replication topologies and keeping Zookeeper nodes consistent with changes.",
-    },
-    {
-      company: "Nvidia",
-      href: "https://nvidia.com/",
-      badges: [],
-      location: "Santa Clara, CA",
-      title: "Software Engineer",
-      logoUrl: "/nvidia.png",
-      start: "January 2020",
-      end: "April 2020",
-      description:
-        "Architected and wrote the entire MVP of the GeForce Now Cloud Gaming internal admin and A/B testing dashboard using React, Redux, TypeScript, and Python.",
-    },
-    {
-      company: "Splunk",
-      href: "https://splunk.com",
-      badges: [],
-      location: "San Jose, CA",
-      title: "Software Engineer",
-      logoUrl: "/splunk.svg",
-      start: "January 2019",
-      end: "April 2019",
-      description:
-        "Co-developed a prototype iOS app with another intern in Swift for the new Splunk Phantom security orchestration product (later publicly demoed and launched at .conf annual conference in Las Vegas). Implemented a realtime service for the iOS app in Django (Python) and C++; serialized data using protobufs transmitted over gRPC resulting in an approximate 500% increase in data throughput.",
-    },
-    {
-      company: "Lime",
-      href: "https://li.me/",
-      badges: [],
-      location: "San Francisco, CA",
-      title: "Software Engineer",
-      logoUrl: "/lime.svg",
-      start: "January 2018",
-      end: "April 2018",
-      description:
-        "Proposed and implemented an internal ruby API for sending/receiving commands to scooters over LTE networks. Developed a fully automated bike firmware update system to handle asynchronous firmware updates of over 100,000+ scooters worldwide, and provide progress reports in real-time using React, Ruby on Rails, PostgreSQL and AWS EC2 saving hundreds of developer hours.",
-    },
-    {
-      company: "Mitre Media",
-      href: "https://mitremedia.com/",
-      badges: [],
-      location: "Toronto, ON",
-      title: "Software Engineer",
-      logoUrl: "/mitremedia.png",
-      start: "May 2017",
-      end: "August 2017",
-      description:
-        "Designed and implemented a robust password encryption and browser cookie storage system in Ruby on Rails. Leveraged the Yahoo finance API to develop the dividend.com equity screener",
-    },
-  ],
+ 
+work: [
+  {
+    company: "KPMG",
+    href: "https://kpmg.com/",
+    badges: [],
+    location: "Nigeria",
+    title: "Information Technology Intern",
+    logoUrl: "",
+    start: "Jul 2026",
+    end: "Sep 2026",
+    description:
+      "Provided helpdesk support, assisted with technical troubleshooting, and supported users with day-to-day IT-related issues and technology operations.",
+  },
+  {
+    company: "SPC Universe",
+    href: "",
+    badges: [],
+    location: "Nigeria",
+    title: "Cybersecurity Intern",
+    logoUrl: "",
+    start: "Sep 2026",
+    end: "Oct 2026",
+    description:
+      "Participated in vulnerability assessment activities to identify potential security weaknesses and supported security monitoring activities to identify potential security concerns.",
+  },
+],
+
   education: [
     {
       school: "Buildspace",
@@ -189,130 +133,68 @@ export const DATA = {
       end: "2016",
     },
   ],
-  projects: [
-    {
-      title: "Chat Collect",
-      href: "https://chatcollect.com",
-      dates: "Jan 2024 - Feb 2024",
-      active: true,
-      description:
-        "With the release of the [OpenAI GPT Store](https://openai.com/blog/introducing-the-gpt-store), I decided to build a SaaS which allows users to collect email addresses from their GPT users. This is a great way to build an audience and monetize your GPT API usage.",
-      technologies: [
-        "Next.js",
-        "Typescript",
-        "PostgreSQL",
-        "Prisma",
-        "TailwindCSS",
-        "Stripe",
-        "Shadcn UI",
-        "Magic UI",
-      ],
-      links: [
-        {
-          type: "Website",
-          href: "https://chatcollect.com",
-          icon: <Icons.globe className="size-3" />,
-        },
-      ],
-      image: "",
-      video:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/chat-collect.mp4",
-    },
-    {
-      title: "Magic UI",
-      href: "https://magicui.design",
-      dates: "June 2023 - Present",
-      active: true,
-      description:
-        "Designed, developed and sold animated UI components for developers.",
-      technologies: [
-        "Next.js",
-        "Typescript",
-        "PostgreSQL",
-        "Prisma",
-        "TailwindCSS",
-        "Stripe",
-        "Shadcn UI",
-        "Magic UI",
-      ],
-      links: [
-        {
-          type: "Website",
-          href: "https://magicui.design",
-          icon: <Icons.globe className="size-3" />,
-        },
-        {
-          type: "Source",
-          href: "https://github.com/magicuidesign/magicui",
-          icon: <Icons.github className="size-3" />,
-        },
-      ],
-      image: "",
-      video: "https://cdn.magicui.design/bento-grid.mp4",
-    },
-    {
-      title: "llm.report",
-      href: "https://llm.report",
-      dates: "April 2023 - September 2023",
-      active: true,
-      description:
-        "Developed an open-source logging and analytics platform for OpenAI: Log your ChatGPT API requests, analyze costs, and improve your prompts.",
-      technologies: [
-        "Next.js",
-        "Typescript",
-        "PostgreSQL",
-        "Prisma",
-        "TailwindCSS",
-        "Shadcn UI",
-        "Magic UI",
-        "Stripe",
-        "Cloudflare Workers",
-      ],
-      links: [
-        {
-          type: "Website",
-          href: "https://llm.report",
-          icon: <Icons.globe className="size-3" />,
-        },
-        {
-          type: "Source",
-          href: "https://github.com/dillionverma/llm.report",
-          icon: <Icons.github className="size-3" />,
-        },
-      ],
-      image: "",
-      video: "https://cdn.llm.report/openai-demo.mp4",
-    },
-    {
-      title: "Automatic Chat",
-      href: "https://automatic.chat",
-      dates: "April 2023 - March 2024",
-      active: true,
-      description:
-        "Developed an AI Customer Support Chatbot which automatically responds to customer support tickets using the latest GPT models.",
-      technologies: [
-        "Next.js",
-        "Typescript",
-        "PostgreSQL",
-        "Prisma",
-        "TailwindCSS",
-        "Shadcn UI",
-        "Magic UI",
-        "Stripe",
-        "Cloudflare Workers",
-      ],
-      links: [
-        {
-          type: "Website",
-          href: "https://automatic.chat",
-          icon: <Icons.globe className="size-3" />,
-        },
-      ],
-      image: "",
-      video:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/automatic-chat.mp4",
-    },
-  ],
+
+projects: [
+  {
+    title: "Windows System Administration & Troubleshooting",
+    href: "",
+    dates: "2026",
+    active: false,
+    description:
+      "BUSINESS CHALLENGE: Computer performance issues, recurring system errors and poorly configured security settings can disrupt employee productivity and expose organisations to operational risks. OBJECTIVE: Conduct a structured Windows system health assessment to identify performance bottlenecks, investigate system errors and evaluate security configuration. WORK PERFORMED: Assessed CPU, memory and disk utilisation; investigated resource-intensive applications and startup programmes; reviewed Windows Event Viewer records; investigated recurring service failures; and examined BitLocker encryption and protection status. KEY FINDINGS: Identified resource-intensive applications, recurring Service Control Manager errors and a BitLocker configuration requiring further security review. The system showed full-volume encryption while BitLocker protection was reported as off. BUSINESS VALUE: This type of assessment helps organisations identify system issues earlier, make informed troubleshooting decisions, improve endpoint visibility and investigate security configuration gaps before they affect business operations.",
+    technologies: [
+      "Windows 11",
+      "Task Manager",
+      "Event Viewer",
+      "BitLocker",
+      "System Diagnostics",
+      "Windows Administration"
+    ],
+    links: [],
+    image: "",
+    video: ""
+  },
+  {
+    title: "Network Troubleshooting & Diagnostics",
+    href: "",
+    dates: "2026",
+    active: false,
+    description:
+      "BUSINESS CHALLENGE: Unstable network connectivity, slow internet access and DNS resolution problems can prevent employees from accessing business applications, communicating with colleagues and completing essential tasks. OBJECTIVE: Investigate network connectivity and identify potential sources of communication delays and packet loss through structured diagnostic testing. WORK PERFORMED: Examined network configuration using ipconfig; conducted connectivity tests using Ping; investigated DNS resolution using NSLookup; tested local and external connectivity; and examined network routes and latency patterns. KEY FINDINGS: Local connectivity tests recorded no packet loss, while other tests revealed elevated external latency and intermittent packet loss. DNS queries successfully resolved the tested domain. BUSINESS VALUE: Structured network diagnostics help organisations narrow down connectivity problems, reduce guesswork during troubleshooting, distinguish local connectivity issues from external network problems and restore employees' access to essential services more efficiently.",
+    technologies: [
+      "Windows Networking",
+      "Command Prompt",
+      "Ping",
+      "IPConfig",
+      "NSLookup",
+      "Trace Route",
+      "Network Diagnostics"
+    ],
+    links: [],
+    image: "",
+    video: ""
+  },
+  {
+    title: "Service Desk Incident Management",
+    href: "",
+    dates: "2026 - In Progress",
+    active: true,
+    description:
+      "BUSINESS CHALLENGE: Without a structured incident management process, employee IT complaints can become difficult to track, prioritise and resolve. Unrecorded issues can lead to delayed responses, poor accountability and recurring operational disruptions. OBJECTIVE: Develop a structured service desk incident management workflow for recording, categorising, prioritising, tracking and documenting IT support requests. WORK PLANNED: Create an incident register; document reported issues; assign incident categories and priority levels; track incident statuses; record troubleshooting activities and resolutions; and prepare a summary report of support activities. BUSINESS VALUE: A structured incident management process gives organisations better visibility into outstanding IT issues, supports accountability, helps identify recurring technical problems and creates a more consistent employee support experience. PROJECT STATUS: Practical implementation and documentation in progress.",
+    technologies: [
+      "Microsoft Excel",
+      "Microsoft Word",
+      "Incident Management",
+      "Ticket Documentation",
+      "Incident Prioritisation",
+      "IT Service Desk"
+    ],
+    links: [],
+    image: "",
+    video: ""
+  }
+],
+
   hackathons: [
     {
       title: "Hack Western 5",
