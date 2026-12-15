@@ -1,3 +1,8 @@
+import {
+  Timeline,
+  TimelineItem,
+  TimelineConnectItem,
+} from "@/components/timeline";
 
 export default function HackathonsSection() {
   const principles = [
