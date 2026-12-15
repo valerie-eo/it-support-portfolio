@@ -136,6 +136,7 @@ work: [
     },
   ],
 
+
 projects: [
   {
     title: "Windows System Administration & Troubleshooting",
@@ -143,18 +144,18 @@ projects: [
     dates: "2026",
     active: false,
     description:
-      "BUSINESS CHALLENGE: Computer performance issues, recurring system errors and poorly configured security settings can disrupt employee productivity and expose organisations to operational risks. OBJECTIVE: Conduct a structured Windows system health assessment to identify performance bottlenecks, investigate system errors and evaluate security configuration. WORK PERFORMED: Assessed CPU, memory and disk utilisation; investigated resource-intensive applications and startup programmes; reviewed Windows Event Viewer records; investigated recurring service failures; and examined BitLocker encryption and protection status. KEY FINDINGS: Identified resource-intensive applications, recurring Service Control Manager errors and a BitLocker configuration requiring further security review. The system showed full-volume encryption while BitLocker protection was reported as off. BUSINESS VALUE: This type of assessment helps organisations identify system issues earlier, make informed troubleshooting decisions, improve endpoint visibility and investigate security configuration gaps before they affect business operations.",
+      "A practical Windows 11 system health assessment focused on identifying performance bottlenecks, investigating system errors and reviewing security configuration. WORK PERFORMED: Assessed CPU, memory and disk utilisation; investigated resource-intensive applications and startup programmes; reviewed Windows Event Viewer records; examined recurring service failures; and checked BitLocker status. KEY FINDINGS: Identified resource-intensive applications, recurring Service Control Manager errors and a BitLocker configuration requiring further review. The volume was fully encrypted, but protection was reported as off. WHAT THIS DEMONSTRATES: The ability to investigate endpoint performance, interpret system records, document findings and identify configuration issues that may require further attention.",
     technologies: [
       "Windows 11",
       "Task Manager",
       "Event Viewer",
       "BitLocker",
       "System Diagnostics",
-      "Windows Administration"
+      "Windows Administration",
     ],
     links: [],
     image: "",
-    video: ""
+    video: "",
   },
   {
     title: "Network Troubleshooting & Diagnostics",
@@ -162,7 +163,7 @@ projects: [
     dates: "2026",
     active: false,
     description:
-      "BUSINESS CHALLENGE: Unstable network connectivity, slow internet access and DNS resolution problems can prevent employees from accessing business applications, communicating with colleagues and completing essential tasks. OBJECTIVE: Investigate network connectivity and identify potential sources of communication delays and packet loss through structured diagnostic testing. WORK PERFORMED: Examined network configuration using ipconfig; conducted connectivity tests using Ping; investigated DNS resolution using NSLookup; tested local and external connectivity; and examined network routes and latency patterns. KEY FINDINGS: Local connectivity tests recorded no packet loss, while other tests revealed elevated external latency and intermittent packet loss. DNS queries successfully resolved the tested domain. BUSINESS VALUE: Structured network diagnostics help organisations narrow down connectivity problems, reduce guesswork during troubleshooting, distinguish local connectivity issues from external network problems and restore employees' access to essential services more efficiently.",
+      "A practical network diagnostic exercise investigating connectivity problems, elevated latency and potential packet loss. WORK PERFORMED: Examined network configuration using IPConfig; tested connectivity using Ping; investigated DNS resolution using NSLookup; compared local and external connectivity; and examined network routes and latency patterns. KEY FINDINGS: Local connectivity tests recorded no packet loss, while external tests showed elevated latency and intermittent packet loss. DNS queries successfully resolved the tested domain. WHAT THIS DEMONSTRATES: A structured approach to network troubleshooting, using diagnostic tools to investigate connectivity, interpret test results and narrow down possible sources of network problems.",
     technologies: [
       "Windows Networking",
       "Command Prompt",
@@ -170,11 +171,11 @@ projects: [
       "IPConfig",
       "NSLookup",
       "Trace Route",
-      "Network Diagnostics"
+      "Network Diagnostics",
     ],
     links: [],
     image: "",
-    video: ""
+    video: "",
   },
   {
     title: "Service Desk Incident Management",
@@ -182,20 +183,21 @@ projects: [
     dates: "2026 - In Progress",
     active: true,
     description:
-      "BUSINESS CHALLENGE: Without a structured incident management process, employee IT complaints can become difficult to track, prioritise and resolve. Unrecorded issues can lead to delayed responses, poor accountability and recurring operational disruptions. OBJECTIVE: Develop a structured service desk incident management workflow for recording, categorising, prioritising, tracking and documenting IT support requests. WORK PLANNED: Create an incident register; document reported issues; assign incident categories and priority levels; track incident statuses; record troubleshooting activities and resolutions; and prepare a summary report of support activities. BUSINESS VALUE: A structured incident management process gives organisations better visibility into outstanding IT issues, supports accountability, helps identify recurring technical problems and creates a more consistent employee support experience. PROJECT STATUS: Practical implementation and documentation in progress.",
+      "A practical project focused on developing a structured workflow for recording, prioritising and tracking IT support requests. OBJECTIVE: Build an incident management process that improves visibility, documentation and accountability. WORK PLANNED: Create an incident register; record and categorise reported issues; assign priority levels; track incident statuses; document troubleshooting activities and resolutions; and prepare a summary report. WHAT THIS DEMONSTRATES: An understanding of incident management principles, organised support documentation, issue prioritisation and the importance of consistent service desk processes. PROJECT STATUS: Practical implementation and documentation in progress.",
     technologies: [
       "Microsoft Excel",
       "Microsoft Word",
       "Incident Management",
       "Ticket Documentation",
       "Incident Prioritisation",
-      "IT Service Desk"
+      "IT Service Desk",
     ],
     links: [],
     image: "",
-    video: ""
-  }
+    video: "",
+  },
 ],
+
 
   hackathons: [
     {
