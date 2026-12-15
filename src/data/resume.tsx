@@ -72,6 +72,7 @@ export const DATA = {
   },
 
  
+
 work: [
   {
     company: "KPMG",
@@ -83,7 +84,7 @@ work: [
     start: "Jul 2026",
     end: "Sep 2026",
     description:
-      "Provided helpdesk support, assisted with technical troubleshooting, and supported users with day-to-day IT-related issues and technology operations.",
+      "Supported day-to-day helpdesk operations by assisting users with IT-related issues, carrying out technical troubleshooting, and helping address technology problems that affected their daily work.",
   },
   {
     company: "SPC Universe",
@@ -95,9 +96,10 @@ work: [
     start: "Sep 2026",
     end: "Oct 2026",
     description:
-      "Participated in vulnerability assessment activities to identify potential security weaknesses and supported security monitoring activities to identify potential security concerns.",
+      "Contributed to vulnerability assessment activities to identify potential security weaknesses and supported security monitoring activities to help identify and flag potential security concerns.",
   },
 ],
+
 
   education: [
     {
