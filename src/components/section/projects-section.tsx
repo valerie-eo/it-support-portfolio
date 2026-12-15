@@ -5,6 +5,14 @@ import { DATA } from "@/data/resume";
 
 const BLUR_FADE_DELAY = 0.04;
 
+function createSlug(title: string) {
+  return title
+    .toLowerCase()
+    .replace(/&/g, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+}
+
 export default function ProjectsSection() {
   return (
     <section id="projects">
@@ -45,7 +53,7 @@ export default function ProjectsSection() {
               className="h-full"
             >
               <ProjectCard
-                href={project.href}
+              href={`/projects/${createSlug(project.title)}`}
                 title={project.title}
                 description={project.description}
                 dates={project.dates}
