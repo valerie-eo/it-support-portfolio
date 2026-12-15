@@ -53,7 +53,7 @@ export default function ProjectsSection() {
               className="h-full"
             >
               <ProjectCard
-              href={`/projects/${createSlug(project.title)}`}
+            href={`/projects/${createSlug(project.title)}`}
                 title={project.title}
                 description={project.description}
                 dates={project.dates}
