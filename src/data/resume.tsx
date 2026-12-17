@@ -142,6 +142,8 @@ projects: [
     title: "Windows System Administration & Troubleshooting",
     href: "",
     dates: "2026",
+    shortDescription:
+  "A Windows 11 system assessment focused on investigating performance, reviewing system errors and examining endpoint security configuration.",
     active: false,
     description:
       "A practical Windows 11 system health assessment focused on identifying performance bottlenecks, investigating system errors and reviewing security configuration. WORK PERFORMED: Assessed CPU, memory and disk utilisation; investigated resource-intensive applications and startup programmes; reviewed Windows Event Viewer records; examined recurring service failures; and checked BitLocker status. KEY FINDINGS: Identified resource-intensive applications, recurring Service Control Manager errors and a BitLocker configuration requiring further review. The volume was fully encrypted, but protection was reported as off. WHAT THIS DEMONSTRATES: The ability to investigate endpoint performance, interpret system records, document findings and identify configuration issues that may require further attention.",
@@ -161,6 +163,8 @@ projects: [
     title: "Network Troubleshooting & Diagnostics",
     href: "",
     dates: "2026",
+    shortDescription:
+  "A practical networking exercise investigating connectivity, DNS resolution, latency and packet loss using Windows diagnostic tools.",
     active: false,
     description:
       "A practical network diagnostic exercise investigating connectivity problems, elevated latency and potential packet loss. WORK PERFORMED: Examined network configuration using IPConfig; tested connectivity using Ping; investigated DNS resolution using NSLookup; compared local and external connectivity; and examined network routes and latency patterns. KEY FINDINGS: Local connectivity tests recorded no packet loss, while external tests showed elevated latency and intermittent packet loss. DNS queries successfully resolved the tested domain. WHAT THIS DEMONSTRATES: A structured approach to network troubleshooting, using diagnostic tools to investigate connectivity, interpret test results and narrow down possible sources of network problems.",
@@ -181,6 +185,8 @@ projects: [
     title: "Service Desk Incident Management",
     href: "",
     dates: "2026 - In Progress",
+    shortDescription:
+  "A practical project developing a structured approach to recording, prioritising and tracking IT support incidents.",
     active: true,
     description:
       "A practical project focused on developing a structured workflow for recording, prioritising and tracking IT support requests. OBJECTIVE: Build an incident management process that improves visibility, documentation and accountability. WORK PLANNED: Create an incident register; record and categorise reported issues; assign priority levels; track incident statuses; document troubleshooting activities and resolutions; and prepare a summary report. WHAT THIS DEMONSTRATES: An understanding of incident management principles, organised support documentation, issue prioritisation and the importance of consistent service desk processes. PROJECT STATUS: Practical implementation and documentation in progress.",
