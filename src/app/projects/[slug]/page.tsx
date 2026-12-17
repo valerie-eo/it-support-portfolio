@@ -151,37 +151,37 @@ export default async function ProjectDetailPage({ params }: Props) {
   <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
     {[
       {
-        src: "/projects/windows-system-administration/system-information.png",
+        src: "/projects/windows-system-administration/System%20Info.png",
         title: "System Information",
         caption: "Windows 11 environment and system specifications.",
       },
       {
-        src: "/projects/windows-system-administration/task-manager-cpu.png",
+        src: "/projects/windows-system-administration/Task%20manager%20CPU.png",
         title: "CPU Performance",
         caption: "Processor utilisation and resource-intensive applications.",
       },
       {
-        src: "/projects/windows-system-administration/task-manager-memory.png",
+        src: "/projects/windows-system-administration/Task%20manager%20Memory.png",
         title: "Memory Performance",
         caption: "RAM utilisation and application memory usage.",
       },
       {
-        src: "/projects/windows-system-administration/task-manager-disk.png",
+        src: "/projects/windows-system-administration/Task%20Manager%20Disk.png",
         title: "Disk Performance",
         caption: "Disk activity and application resource usage.",
       },
       {
-        src: "/projects/windows-system-administration/startup-apps.png",
+        src: "/projects/windows-system-administration/Startup%20apps.png",
         title: "Startup Applications",
         caption: "Applications reviewed for their impact on startup performance.",
       },
       {
-        src: "/projects/windows-system-administration/event-viewer.png",
+        src:"/projects/windows-system-administration/Event%20viewer.png",
         title: "Event Viewer",
         caption: "System records reviewed during troubleshooting.",
       },
       {
-        src: "/projects/windows-system-administration/bitlocker-status.png",
+        src: "/projects/windows-system-administration/Bitlocker.png",
         title: "BitLocker Configuration",
         caption: "Disk encryption and protection status reviewed during the assessment.",
       },
