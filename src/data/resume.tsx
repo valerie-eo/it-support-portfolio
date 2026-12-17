@@ -22,8 +22,7 @@ export const DATA = {
   locationLink: "https://www.google.com/maps/search/?api=1&query=Abuja%2C%20Nigeria",
   description:
     "IT Support Professional focused on technical troubleshooting, systems administration, and helping businesses maintain reliable technology environments.",
-  summary:
-    "I am an IT Support Professional with experience in helpdesk support and a growing foundation in systems administration, networking, and technical troubleshooting. I enjoy identifying technical problems, understanding how systems work, and helping people use technology more effectively. My goal is to help businesses build and maintain reliable, efficient technology environments.",
+summary: "I like making technology work the way it should — helping people solve problems, making systems easier to use, and finding practical ways to keep things running smoothly.\n\nMy experience spans IT support, troubleshooting and cybersecurity, but what I enjoy most is understanding a problem and figuring out how to make things better.",
   avatarUrl: "/me.jpg",
   skills: [
    { name: "IT Support", icon: Headphones },
