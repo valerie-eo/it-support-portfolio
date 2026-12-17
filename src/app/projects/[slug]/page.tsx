@@ -141,22 +141,72 @@ export default async function ProjectDetailPage({ params }: Props) {
             </ul>
           </Section>
 
-          <Section title="Screenshots & Evidence">
-            <p>
-              Evidence from the practical assessment will be added here,
-              including system performance checks, Event Viewer records
-              and BitLocker status.
-            </p>
-            <div className="rounded-lg border border-dashed p-6 text-center">
-              <p className="text-sm font-medium text-foreground">
-                Project evidence coming soon
-              </p>
-              <p className="mt-1 text-xs">
-                Screenshots from the Windows 11 assessment will be displayed
-                in this section.
-              </p>
-            </div>
-          </Section>
+         
+<Section title="Screenshots & Evidence">
+  <p>
+    Screenshots captured during the Windows 11 assessment,
+    documenting the checks performed and findings identified.
+  </p>
+
+  <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
+    {[
+      {
+        src: "/projects/windows-system-administration/system-information.png",
+        title: "System Information",
+        caption: "Windows 11 environment and system specifications.",
+      },
+      {
+        src: "/projects/windows-system-administration/task-manager-cpu.png",
+        title: "CPU Performance",
+        caption: "Processor utilisation and resource-intensive applications.",
+      },
+      {
+        src: "/projects/windows-system-administration/task-manager-memory.png",
+        title: "Memory Performance",
+        caption: "RAM utilisation and application memory usage.",
+      },
+      {
+        src: "/projects/windows-system-administration/task-manager-disk.png",
+        title: "Disk Performance",
+        caption: "Disk activity and application resource usage.",
+      },
+      {
+        src: "/projects/windows-system-administration/startup-apps.png",
+        title: "Startup Applications",
+        caption: "Applications reviewed for their impact on startup performance.",
+      },
+      {
+        src: "/projects/windows-system-administration/event-viewer.png",
+        title: "Event Viewer",
+        caption: "System records reviewed during troubleshooting.",
+      },
+      {
+        src: "/projects/windows-system-administration/bitlocker-status.png",
+        title: "BitLocker Configuration",
+        caption: "Disk encryption and protection status reviewed during the assessment.",
+      },
+    ].map((item) => (
+      <figure key={item.title} className="flex flex-col gap-3">
+        <div className="overflow-hidden rounded-lg border bg-muted">
+          <img
+            src={item.src}
+            alt={item.title}
+            className="h-auto w-full object-contain"
+          />
+        </div>
+        <figcaption>
+          <p className="text-sm font-semibold text-foreground">
+            {item.title}
+          </p>
+          <p className="text-xs leading-5 text-muted-foreground">
+            {item.caption}
+          </p>
+        </figcaption>
+      </figure>
+    ))}
+  </div>
+</Section>
+
 
           <Section title="Key Takeaways">
             This project demonstrates my ability to approach endpoint
