@@ -55,7 +55,7 @@ export default function ProjectsSection() {
               <ProjectCard
             href={`/projects/${createSlug(project.title)}`}
                 title={project.title}
-                description={project.description}
+              description={project.shortDescription}
                 dates={project.dates}
                 tags={project.technologies}
                 image={project.image}
