@@ -23,7 +23,7 @@ export const DATA = {
   description:
     "IT Support Professional focused on technical troubleshooting, systems administration, and helping businesses maintain reliable technology environments.",
 summary: "I like making technology work the way it should — helping people solve problems, making systems easier to use, and finding practical ways to keep things running smoothly.\n\nMy experience spans IT support, troubleshooting and cybersecurity, but what I enjoy most is understanding a problem and figuring out how to make things better.",
-  avatarUrl: "/me.jpg",
+ avatarUrl: "/me.jpg",
   skills: [
    { name: "IT Support", icon: Headphones },
 { name: "Technical Troubleshooting", icon: Wrench },
