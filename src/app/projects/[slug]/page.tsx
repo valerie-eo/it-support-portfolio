@@ -306,25 +306,25 @@ const isNetworkProject =
             <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
               {[
                 {
-                  src: "/projects/network-troubleshooting/ip-configuration.png",
+                  src: "/network-troubleshooting/ip-configuration.png",
                   title: "Network Configuration",
                   caption:
                     "Device IP configuration, network adapter and gateway details.",
                 },
                 {
-                  src: "/projects/network-troubleshooting/dns-resolution.png",
+                  src: "/network-troubleshooting/dns-resolution.png",
                   title: "DNS Resolution Testing",
                   caption:
                     "Comparison of DNS lookups using the configured DNS server and Google Public DNS.",
                 },
                 {
-                  src: "/projects/network-troubleshooting/wireshark-dns-analysis.png",
+                  src: "/network-troubleshooting/wireshark-dns-analysis.png",
                   title: "DNS Traffic Analysis",
                   caption:
                     "DNS queries and responses inspected using Wireshark.",
                 },
                 {
-                  src: "/projects/network-troubleshooting/wireshark-tcp-analysis.png",
+                  src: "/network-troubleshooting/wireshark-tcp-analysis.png",
                   title: "TCP Packet Analysis",
                   caption:
                     "TCP traffic inspection, including duplicate acknowledgements and previously uncaptured segments.",
