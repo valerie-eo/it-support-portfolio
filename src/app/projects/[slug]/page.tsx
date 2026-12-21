@@ -51,7 +51,10 @@ export default async function ProjectDetailPage({ params }: Props) {
 
 const isNetworkProject =
   slug === "network-troubleshooting-diagnostics";
-
+  
+const isServiceDeskProject =
+  slug === "service-desk-incident-management";
+  
   return (
     <main className="mx-auto flex w-full max-w-3xl flex-col gap-10 py-8 px-4">
       <Link
@@ -77,13 +80,15 @@ const isNetworkProject =
           {project.title}
         </h1>
 
-              <p className="text-base leading-7 text-muted-foreground">
-          {isWindowsProject
-            ? "A practical Windows 11 system health assessment focused on investigating performance, reviewing system errors and examining endpoint security configuration."
-            : isNetworkProject
-              ? "A hands-on network troubleshooting exercise investigating connectivity, DNS resolution, latency and packet loss using Windows diagnostic tools and Wireshark."
-              : project.description.split("WORK PERFORMED:")[0].split("OBJECTIVE:")[0]}
-        </p>
+            <p className="text-base leading-7 text-muted-foreground">
+  {isWindowsProject
+    ? "A practical Windows 11 system health assessment focused on investigating performance, reviewing system errors and examining endpoint security configuration."
+    : isNetworkProject
+      ? "A hands-on network troubleshooting exercise investigating connectivity, DNS resolution, latency and packet loss using Windows diagnostic tools and Wireshark."
+      : isServiceDeskProject
+        ? "An Excel-based IT service desk solution developed to organise, prioritise, track and report employee support incidents within a simulated organisation."
+        : project.description.split("WORK PERFORMED:")[0].split("OBJECTIVE:")[0]}
+</p> 
       </header>
       {isWindowsProject ? (
         <>
@@ -359,6 +364,163 @@ const isNetworkProject =
             patterns. It also reinforced the importance of
             documenting observed results without jumping to
             conclusions about their underlying causes.
+          </Section>
+               </>
+      ) : isServiceDeskProject ? (
+        <>
+          <Section title="Overview">
+            This project involved developing an Excel-based IT Service Desk
+            Incident Management System for Nexus Technologies, a simulated
+            organisation. The system was designed to provide a structured
+            method for recording employee IT issues, assigning priorities,
+            monitoring ticket progress and documenting resolutions.
+          </Section>
+
+          <Section title="Project Objectives">
+            The objective was to create a centralised incident register and
+            reporting dashboard that would improve the organisation of
+            support requests and provide visibility into the service desk
+            workload.
+          </Section>
+
+          <Section title="System Design">
+            The workbook consists of two interconnected worksheets:
+            <ul className="list-disc space-y-2 pl-5 mt-3">
+              <li>
+                <strong>Ticket Register:</strong> A centralised record
+                containing twelve fields, including ticket ID, reporting
+                date and time, employee details, department, issue
+                description, category, priority, assigned technician,
+                status, resolution date and resolution notes.
+              </li>
+              <li>
+                <strong>Dashboard:</strong> A reporting interface that
+                summarises ticket volumes, incident statuses, priority
+                distribution and issue categories.
+              </li>
+            </ul>
+          </Section>
+
+          <Section title="Implementation & My Approach">
+            <ul className="list-disc space-y-2 pl-5">
+              <li>
+                Designed a structured incident register with unique
+                ticket identification numbers.
+              </li>
+              <li>
+                Implemented dropdown lists using Excel Data Validation
+                for incident categories, priority levels and ticket
+                statuses.
+              </li>
+              <li>
+                Applied conditional formatting to visually distinguish
+                different priority levels and incident statuses.
+              </li>
+              <li>
+                Used COUNTA and COUNTIF formulas to calculate ticket
+                volumes and generate automatic summaries.
+              </li>
+              <li>
+                Created a dashboard with incident overview metrics,
+                a priority distribution doughnut chart and a category
+                breakdown chart.
+              </li>
+              <li>
+                Recorded resolution dates and notes to maintain a
+                basic history of completed support activities.
+              </li>
+            </ul>
+          </Section>
+
+          <Section title="Testing & Results">
+            The system was populated with five fictional incident
+            records representing common employee IT support issues.
+
+            <p className="mt-3">
+              The initial dashboard displayed:
+            </p>
+
+            <ul className="list-disc space-y-2 pl-5 mt-3">
+              <li>Total tickets: 5</li>
+              <li>Open: 1</li>
+              <li>In Progress: 1</li>
+              <li>Pending: 0</li>
+              <li>Resolved: 3</li>
+              <li>Closed: 0</li>
+            </ul>
+
+            <p className="mt-3">
+              To validate the dashboard, I temporarily changed one
+              incident from Open to Resolved. The dashboard automatically
+              updated the corresponding figures from 1 to 0 for Open
+              tickets and from 3 to 4 for Resolved tickets. The original
+              status was subsequently restored.
+            </p>
+
+            <p className="mt-3">
+              This confirmed that the dashboard formulas were correctly
+              linked to the Ticket Register and responded to changes
+              in the underlying records.
+            </p>
+          </Section>
+
+          <Section title="Screenshots & Evidence">
+            <p>
+              The following screenshots demonstrate the completed
+              incident register and its reporting dashboard.
+            </p>
+
+            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
+              {[
+                {
+                  src: "/service-desk-incident-management/01-ticket-register.png",
+                  title: "IT Service Desk Ticket Register",
+                  caption:
+                    "Structured incident records showing ticket details, categories, priorities, statuses and resolution notes.",
+                },
+                {
+                  src: "/service-desk-incident-management/02-incident-dashboard.png",
+                  title: "Incident Management Dashboard",
+                  caption:
+                    "Automated incident summary showing ticket statuses, priority distribution and category breakdown.",
+                },
+              ].map((item) => (
+                <figure
+                  key={item.title}
+                  className="flex flex-col gap-3"
+                >
+                  <div className="overflow-hidden rounded-lg border bg-muted">
+                    <img
+                      src={item.src}
+                      alt={item.title}
+                      className="h-auto w-full object-contain"
+                    />
+                  </div>
+                  <figcaption>
+                    <p className="text-sm font-semibold text-foreground">
+                      {item.title}
+                    </p>
+                    <p className="text-xs leading-5 text-muted-foreground">
+                      {item.caption}
+                    </p>
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+          </Section>
+
+          <Section title="Key Takeaways">
+            This project strengthened my understanding of IT service
+            desk administration and the importance of structured
+            incident documentation.
+
+            It demonstrated my ability to organise support requests,
+            apply incident categorisation and prioritisation,
+            monitor ticket progress and develop simple reporting
+            solutions that improve visibility and accountability.
+
+            It also reinforced the value of accurate record-keeping
+            and consistent processes in effective IT support operations.
           </Section>
         </>
       ) : (
