@@ -47,7 +47,10 @@ export default async function ProjectDetailPage({ params }: Props) {
   }
 
   const isWindowsProject =
-    slug === "windows-system-administration-troubleshooting";
+  slug === "windows-system-administration-troubleshooting";
+
+const isNetworkProject =
+  slug === "network-troubleshooting-diagnostics";
 
   return (
     <main className="mx-auto flex w-full max-w-3xl flex-col gap-10 py-8 px-4">
@@ -75,12 +78,13 @@ export default async function ProjectDetailPage({ params }: Props) {
         </h1>
 
         <p className="text-base leading-7 text-muted-foreground">
-          {isWindowsProject
-            ? "A practical Windows 11 system health assessment focused on investigating performance, reviewing system errors and examining endpoint security configuration."
-            : project.description.split("WORK PERFORMED:")[0].split("OBJECTIVE:")[0]}
-        </p>
+          
       </header>
-
+{isWindowsProject
+  ? "A practical Windows 11 system health assessment focused on investigating performance, reviewing system errors and examining endpoint security configuration."
+  : isNetworkProject
+    ? "A hands-on network troubleshooting exercise investigating connectivity, DNS resolution, latency and packet loss using Windows diagnostic tools and Wireshark."
+    : project.description.split("WORK PERFORMED:")[0].split("OBJECTIVE:")[0]}
       {isWindowsProject ? (
         <>
           <Section title="Overview">
@@ -207,7 +211,6 @@ export default async function ProjectDetailPage({ params }: Props) {
   </div>
 </Section>
 
-
           <Section title="Key Takeaways">
             This project demonstrates my ability to approach endpoint
             troubleshooting systematically, investigate Windows system
@@ -216,12 +219,154 @@ export default async function ProjectDetailPage({ params }: Props) {
             status instead of relying on assumptions.
           </Section>
         </>
+      ) : isNetworkProject ? (
+        <>
+          <Section title="Overview">
+            This project involved investigating network connectivity,
+            DNS resolution and network performance using Windows
+            command-line tools and Wireshark. The objective was to
+            understand how the device communicated across the network
+            and identify unusual behaviour during connectivity tests.
+          </Section>
+
+          <Section title="The Challenge">
+            The investigation focused on understanding differences
+            between local and external connectivity. While local
+            connectivity tests were successful, external tests showed
+            elevated response times and intermittent packet loss.
+            I used diagnostic tools to gather evidence and investigate
+            network behaviour rather than assume the cause.
+          </Section>
+
+          <Section title="My Approach">
+            <ul className="list-disc space-y-2 pl-5">
+              <li>
+                Used ipconfig to inspect the device's network
+                configuration and adapter details.
+              </li>
+              <li>
+                Used ping to test connectivity to local and external
+                network addresses.
+              </li>
+              <li>
+                Used nslookup to investigate DNS resolution with
+                the configured DNS server and Google Public DNS.
+              </li>
+              <li>
+                Inspected network traffic in Wireshark using DNS
+                and TCP display filters.
+              </li>
+              <li>
+                Reviewed TCP traffic for duplicate acknowledgements
+                and indications of previously uncaptured segments.
+              </li>
+            </ul>
+          </Section>
+
+          <Section title="Findings">
+            <ul className="list-disc space-y-2 pl-5">
+              <li>
+                Local connectivity to 192.168.40.154 was successful,
+                with 0% packet loss and an average response time
+                of approximately 3 ms.
+              </li>
+              <li>
+                External connectivity tests to 8.8.8.8 showed
+                elevated latency, with some responses exceeding
+                one second.
+              </li>
+              <li>
+                A separate connectivity test to 10.37.8.1 showed
+                50% packet loss and elevated response times.
+              </li>
+              <li>
+                DNS lookups successfully resolved google.com using
+                both the configured DNS server and Google Public DNS.
+              </li>
+              <li>
+                Wireshark inspection identified duplicate TCP
+                acknowledgements and previously uncaptured segments
+                during the captured traffic.
+              </li>
+            </ul>
+            <p className="mt-3">
+              These observations indicated areas requiring further
+              investigation. The tests did not establish a definitive
+              cause for the elevated latency or packet loss.
+            </p>
+          </Section>
+
+          <Section title="Screenshots & Evidence">
+            <p>
+              Evidence captured during the network investigation,
+              showing device configuration, connectivity tests,
+              DNS resolution and packet-level traffic inspection.
+            </p>
+
+            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
+              {[
+                {
+                  src: "/projects/network-troubleshooting/ip-configuration.png",
+                  title: "Network Configuration",
+                  caption:
+                    "Device IP configuration, network adapter and gateway details.",
+                },
+                {
+                  src: "/projects/network-troubleshooting/dns-resolution.png",
+                  title: "DNS Resolution Testing",
+                  caption:
+                    "Comparison of DNS lookups using the configured DNS server and Google Public DNS.",
+                },
+                {
+                  src: "/projects/network-troubleshooting/wireshark-dns-analysis.png",
+                  title: "DNS Traffic Analysis",
+                  caption:
+                    "DNS queries and responses inspected using Wireshark.",
+                },
+                {
+                  src: "/projects/network-troubleshooting/wireshark-tcp-analysis.png",
+                  title: "TCP Packet Analysis",
+                  caption:
+                    "TCP traffic inspection, including duplicate acknowledgements and previously uncaptured segments.",
+                },
+              ].map((item) => (
+                <figure key={item.title} className="flex flex-col gap-3">
+                  <div className="overflow-hidden rounded-lg border bg-muted">
+                    <img
+                      src={item.src}
+                      alt={item.title}
+                      className="h-auto w-full object-contain"
+                    />
+                  </div>
+                  <figcaption>
+                    <p className="text-sm font-semibold text-foreground">
+                      {item.title}
+                    </p>
+                    <p className="text-xs leading-5 text-muted-foreground">
+                      {item.caption}
+                    </p>
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+          </Section>
+
+          <Section title="Key Takeaways">
+            This project strengthened my ability to approach
+            network troubleshooting methodically, use diagnostic
+            tools to investigate connectivity and DNS behaviour,
+            and inspect network traffic to identify unusual
+            patterns. It also reinforced the importance of
+            documenting observed results without jumping to
+            conclusions about their underlying causes.
+          </Section>
+        </>
       ) : (
         <Section title="Project Details">
           <Markdown>{project.description}</Markdown>
         </Section>
       )}
-
+        
       <Section title="Tools & Technologies">
         <div className="flex flex-wrap gap-2">
           {project.technologies.map((technology) => (
