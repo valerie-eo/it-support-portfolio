@@ -163,29 +163,29 @@ projects: [
     image: "",
     video: "",
   },
-  {
-    title: "Service Desk Incident Management",
-    href: "",
-    dates: "2026 - In Progress",
-    shortDescription:
-  "A practical project developing a structured approach to recording, prioritising and tracking IT support incidents.",
-    active: true,
-    description:
-      "A practical project focused on developing a structured workflow for recording, prioritising and tracking IT support requests. OBJECTIVE: Build an incident management process that improves visibility, documentation and accountability. WORK PLANNED: Create an incident register; record and categorise reported issues; assign priority levels; track incident statuses; document troubleshooting activities and resolutions; and prepare a summary report. WHAT THIS DEMONSTRATES: An understanding of incident management principles, organised support documentation, issue prioritisation and the importance of consistent service desk processes. PROJECT STATUS: Practical implementation and documentation in progress.",
-    technologies: [
-      "Microsoft Excel",
-      "Microsoft Word",
-      "Incident Management",
-      "Ticket Documentation",
-      "Incident Prioritisation",
-      "IT Service Desk",
-    ],
-    links: [],
-    image: "",
-    video: "",
-  },
-],
-
+ {
+  title: "Service Desk Incident Management",
+  href: "",
+  dates: "2026",
+  shortDescription:
+    "An Excel-based IT service desk solution for recording, prioritising, tracking and reporting employee support incidents.",
+  active: false,
+  description:
+    "A practical IT service desk incident management project developed using Microsoft Excel within a simulated organisation, Nexus Technologies. OBJECTIVE: Develop a structured system for documenting IT support requests, monitoring incident progress and improving visibility into service desk activities. WORK PERFORMED: Designed an incident register containing 12 fields for recording employee issues and tracking tickets; implemented dropdown lists for incident categories, priorities and statuses; applied conditional formatting to highlight ticket priorities and statuses; created an automated dashboard using COUNTA and COUNTIF formulas; and developed charts to visualise incident priority distribution and ticket categories. TESTING: Entered five simulated incidents and tested the dashboard by changing a ticket status, confirming that the summary figures updated automatically. WHAT THIS DEMONSTRATES: Practical understanding of incident logging, categorisation, prioritisation, status tracking, resolution documentation, spreadsheet-based reporting and service desk administration.",
+  technologies: [
+    "Microsoft Excel",
+    "Microsoft Word",
+    "Incident Management",
+    "Data Validation",
+    "Conditional Formatting",
+    "Excel Formulas",
+    "Dashboard Reporting",
+    "IT Service Desk",
+  ],
+  links: [],
+  image: "",
+  video: "",
+},
 
   hackathons: [
     {
