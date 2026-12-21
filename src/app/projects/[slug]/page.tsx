@@ -77,14 +77,14 @@ const isNetworkProject =
           {project.title}
         </h1>
 
-        <p className="text-base leading-7 text-muted-foreground">
-          
+              <p className="text-base leading-7 text-muted-foreground">
+          {isWindowsProject
+            ? "A practical Windows 11 system health assessment focused on investigating performance, reviewing system errors and examining endpoint security configuration."
+            : isNetworkProject
+              ? "A hands-on network troubleshooting exercise investigating connectivity, DNS resolution, latency and packet loss using Windows diagnostic tools and Wireshark."
+              : project.description.split("WORK PERFORMED:")[0].split("OBJECTIVE:")[0]}
+        </p>
       </header>
-{isWindowsProject
-  ? "A practical Windows 11 system health assessment focused on investigating performance, reviewing system errors and examining endpoint security configuration."
-  : isNetworkProject
-    ? "A hands-on network troubleshooting exercise investigating connectivity, DNS resolution, latency and packet loss using Windows diagnostic tools and Wireshark."
-    : project.description.split("WORK PERFORMED:")[0].split("OBJECTIVE:")[0]}
       {isWindowsProject ? (
         <>
           <Section title="Overview">
