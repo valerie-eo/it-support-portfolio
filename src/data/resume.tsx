@@ -186,7 +186,7 @@ projects: [
   image: "",
   video: "",
 },
-
+],
   hackathons: [
     {
       title: "Hack Western 5",
