@@ -138,7 +138,7 @@ projects: [
       "Windows Administration",
     ],
     links: [],
-    image: "",
+   image: "/projects/windows-system-administration/System%20Info.png",
     video: "",
   },
   {
@@ -160,7 +160,7 @@ projects: [
       "Network Diagnostics",
     ],
     links: [],
-    image: "",
+    image: "/network-troubleshooting/wireshark-tcp-analysis.png",
     video: "",
   },
  {
@@ -183,7 +183,7 @@ projects: [
     "IT Service Desk",
   ],
   links: [],
-  image: "",
+image: "/service-desk-incident-management/02-incident-dashboard.png",
   video: "",
 },
 ],
