@@ -24,18 +24,16 @@ export default function ContactSection() {
           Get in Touch
         </h2>
         <p className="mx-auto max-w-lg text-muted-foreground text-balance">
-          Want to chat? Just shoot me a dm{" "}
-          <Link
-          href={DATA.contact.social.GitHub.url}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-blue-500 hover:underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 rounded-sm"
-          >
-            through GitHub
-          </Link>{" "}
-          and I&apos;ll respond whenever I can. I will ignore all
-          soliciting.
-        </p>
+  Have a question, an IT support need, or an opportunity to collaborate?
+  I'd love to hear from you. Feel free to{" "}
+  <Link
+    href="mailto:edoosagievalerie@gmail.com"
+    className="text-blue-500 hover:underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 rounded-sm"
+  >
+    send me an email
+  </Link>
+  .
+</p>
       </div>
     </div>
   );
