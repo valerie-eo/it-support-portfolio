@@ -103,7 +103,7 @@ work: [
   education: [
   {
     school: "Nile University of Nigeria",
-    href: "https://www.nileuniversity.edu.ng/",
+    href: "",
     degree: "Bachelor of Science (BSc) in Computer Science",
     logoUrl: "/nile-university.svg",
     start: "2024",
