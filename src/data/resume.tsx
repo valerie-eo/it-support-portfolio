@@ -79,7 +79,7 @@ work: [
     badges: [],
     location: "Nigeria",
     title: "Information Technology Intern",
-    logoUrl: "",
+    logoUrl: "/kpmg.svg",
     start: "Jul 2026",
     end: "Sep 2026",
     description:
