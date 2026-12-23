@@ -91,7 +91,7 @@ work: [
     badges: [],
     location: "Nigeria",
     title: "Cybersecurity Intern",
-    logoUrl: "/SPC-universe.jpg",
+    logoUrl: "/spc-universe.jpg",
     start: "Sep 2026",
     end: "Oct 2026",
     description:
