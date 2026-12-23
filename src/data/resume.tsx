@@ -113,7 +113,7 @@ work: [
     school: "Bridge House College",
     href: "",
     degree: "University Foundation Programme",
-    logoUrl: "",
+    logoUrl: "/BHC-logo.png",
     start: "2022",
     end: "2023",
   },
