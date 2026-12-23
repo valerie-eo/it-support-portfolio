@@ -26,7 +26,7 @@ function LogoImage({ src, alt }: { src: string; alt: string }) {
       alt={alt}
      className={cn(
   "size-8 md:size-10 p-1 border rounded-full shadow ring-2 ring-border overflow-hidden flex-none",
-  alt === "SPC Universe" ? "object-cover scale-110" : "object-contain"
+  alt === "SPC Universe" ? "object-cover scale-[1.5]" : "object-contain"
 )}
       onError={() => setImageError(true)}
     />
