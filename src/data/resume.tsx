@@ -104,7 +104,7 @@ work: [
     badges: [],
     location: "Nigeria",
     title: "Cybersecurity Intern",
-    logoUrl: "",
+   logoUrl: "/pluralcode.jpg",
     start: "Nov 2025",
     end: "May 2026",
     description:
