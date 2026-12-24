@@ -72,7 +72,20 @@ summary: "I like making technology work the way it should — helping people sol
 
  
 
+
 work: [
+  {
+    company: "SPC Universe",
+    href: "",
+    badges: [],
+    location: "Nigeria",
+    title: "Cybersecurity Intern",
+    logoUrl: "/spc-universe.jpg",
+    start: "Sep 2026",
+    end: "Oct 2026",
+    description:
+      "Contributed to vulnerability assessment activities to identify potential security weaknesses and supported security monitoring activities to help identify and flag potential security concerns.",
+  },
   {
     company: "KPMG",
     href: "https://kpmg.com/",
@@ -86,16 +99,16 @@ work: [
       "Supported day-to-day helpdesk operations by assisting users with IT-related issues, carrying out technical troubleshooting, and helping address technology problems that affected their daily work.",
   },
   {
-    company: "SPC Universe",
+    company: "Pluralcode",
     href: "",
     badges: [],
     location: "Nigeria",
     title: "Cybersecurity Intern",
-    logoUrl: "/spc-universe.jpg",
-    start: "Sep 2026",
-    end: "Oct 2026",
+    logoUrl: "",
+    start: "Nov 2025",
+    end: "May 2026",
     description:
-      "Contributed to vulnerability assessment activities to identify potential security weaknesses and supported security monitoring activities to help identify and flag potential security concerns.",
+      "Participated in hands-on cybersecurity labs and practical exercises, developing foundational skills in Linux command-line operations, virtualisation and cybersecurity tools. Gained practical exposure to technical environments and core cybersecurity concepts.",
   },
 ],
 
