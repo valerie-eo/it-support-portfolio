@@ -23,7 +23,7 @@ export const DATA = {
   description:
   "Tech enthusiast, problem solver and your friendly neighbourhood IT support girl. A little bit of IT, a little bit of cyber, and a lot of curiosity.",
 summary: "I like making technology work the way it should — helping people solve problems, making systems easier to use, and finding practical ways to keep things running smoothly.\n\nMy experience spans IT support, troubleshooting and cybersecurity, but what I enjoy most is understanding a problem and figuring out how to make things better.",
- avatarUrl: "/me.jpg",
+ avatarUrl: "/myself.jpg",
   skills: [
    { name: "IT Support", icon: Headphones },
 { name: "Technical Troubleshooting", icon: Wrench },
