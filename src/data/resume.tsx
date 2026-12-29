@@ -20,8 +20,7 @@ export const DATA = {
   url: "https://github.com/valerie-eo",
   location: "Abuja, Nigeria",
   locationLink: "https://www.google.com/maps/search/?api=1&query=Abuja%2C%20Nigeria",
-  description:
-  "Tech enthusiast, problem solver and your friendly neighbourhood IT support girl. A little bit of IT, a little bit of cyber, and a lot of curiosity.",
+ description: "A curious mind in tech, with interests in IT, cybersecurity and the evolving world of AI.",
 summary: "I like making technology work the way it should — helping people solve problems, making systems easier to use, and finding practical ways to keep things running smoothly.\n\nMy experience spans IT support, troubleshooting and cybersecurity, but what I enjoy most is understanding a problem and figuring out how to make things better.",
  avatarUrl: "/myself.jpg",
   skills: [
